@@ -1,6 +1,6 @@
 # node.js
-This plugin is designed for node.js and uses `require`
-There is an ''issue'', which is actually a question about how to use it in a browser, no node.js
+This plugin is designed for node.js and uses `require`.
+You will find an ''issue'' in the issue list, which is actually a question about how to use it in a browser, no node.js
 One possibility is to use `browserify`.
 
 # reusability

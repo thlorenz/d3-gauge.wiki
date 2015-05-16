@@ -11,6 +11,6 @@ This can make re-use a bit complicated.
 
 Creating gauges programmatically, using dynamic data from d3 itself, for example to define position or range values, can be a challenge.
 
-An interesting article on this topic can be found at:
-
-http://bocoup.com/weblog/author/mike-pennisi/
+Interesting articles on this topic can be found at:
+* http://bost.ocks.org/mike/chart/
+* http://bocoup.com/weblog/author/mike-pennisi/
